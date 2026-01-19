@@ -1,4 +1,5 @@
-**Setup**
+## Setup
+
 * Following the lecture instructions, I pulled the [arm64 image](https://hub.docker.com/r/risserlin/bcb420-base-image) since I am on an M chip MacBook 
 
 `docker pull risserlin/bcb420-base-image:winter2026-arm64`
@@ -15,7 +16,7 @@ docker run -e PASSWORD=changeit --rm \
 
 
 
-**Adding Additional Packages**
+## Adding Additional Packages
 * First create a Dockerfile within the base directory
 * Added the following information:
 
@@ -27,7 +28,7 @@ RUN R -e "install.packages('pheatmap')"
 
 
 
-**Creating a New Container**
+## Creating a New Container
 
 First, in the directory containing the newly created Dockerfile I built a new image and named it "vic_bcb420". This will contain the newly added packages.
 
