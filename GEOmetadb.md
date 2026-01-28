@@ -46,6 +46,7 @@ library(DBI)
 library(RSQLite)
 ```
 
+### Connect to the Database
 ```{r connect-database}
 con <- dbConnect(SQLite(), 'GEOmetadb.sqlite')
 ```
