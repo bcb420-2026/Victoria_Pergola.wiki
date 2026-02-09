@@ -39,8 +39,8 @@ To run the container:
 ```
 docker run -d \
   -p 8787:8787 \
-  -e PASSWORD=coolcucumber2 \  
-  -v $(pwd):/home/rstudio/projects \
+  -e PASSWORD=coolcucumber2 \
+  -v "$(pwd)":/home/rstudio/projects \
   --name vic_container \
   vic_bcb420
 ```
