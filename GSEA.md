@@ -19,7 +19,7 @@ This analysis uses a pre-ranked gene list comparing the mesenchymal and immunore
 | Parameter | Value | Rationale |
 |---|---|---|
 | Ranked list | MesenvsImmuno_RNASeq_ranks.rnk | Pre-ranked by a signed metric capturing both direction and magnitude of differential expression between subtypes |
-| Gene set collection | Human_GOBP_AllPathways_noPFOCR_no_GO_iea_September_01_2025_symbol.gmt | Bader Lab collection combining GO:BP and curated pathways; excludes IEA annotations and PFOCR to retain only experimentally supported gene sets |
+| Gene set collection | [Bader Lab gene set](http://download.baderlab.org/EM_Genesets/) | Bader Lab collection combining GO:BP and curated pathways; excludes IEA annotations and PFOCR to retain only experimentally supported gene sets |
 | Maximum gene set size | 200 | Removes very large, uninformative parent terms (e.g. "biological process") that match too broadly to be interpretable |
 | Minimum gene set size | 15 | Removes very small gene sets that produce unreliable enrichment scores under permutation — too few genes yield an unstable null distribution |
 | Permutation type | Gene set | Appropriate for a pre-ranked analysis where phenotype labels are not available; permutes gene set membership rather than sample labels |
