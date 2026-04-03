@@ -1,4 +1,3 @@
-# Journal Entry - Identifier Mapping Exercise
 
 **Exercise repo:** `in_class_exercises/id_mapping`
 **Primary GEO records:** GSE119732 and GSE122380
