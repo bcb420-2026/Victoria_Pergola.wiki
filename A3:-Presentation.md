@@ -33,9 +33,35 @@ I used a **two-row horizontal layout** with swimlanes:
 Each box contains four things: the step name, the tool and version, the key function or parameter, and the output. For example: *Filter & Normalize / edgeR v4 / filterByExpr + TMM / 16,413 genes*. 
 
 
-<img width="2000" height="850" alt="image" src="https://github.com/user-attachments/assets/adaefdbd-f419-450f-ae4a-2e941edad025" />
+<img width="1440" height="700" alt="image" src="https://github.com/user-attachments/assets/adaefdbd-f419-450f-ae4a-2e941edad025" />
 
  
+---
+ 
+## Step 3: Answering the Biological Question
+ 
+**1. Did we see the predicted downregulation of mechanosensing?**
+* ORA identified negative regulation of integrin-mediated cell adhesion as the top downregulated term (FDR = 3.2×10⁻³)
+* Integrins are the primary sensors of ECM stiffness, so their transcriptional withdrawal is direct evidence that the MeCo-driving mechanosensing cascade is being reversed (Zhang, M., & Zhang, B. 2025).
+ 
+**2. Did we see the predicted metabolic shift?**
+* ORA, GSEA, and EnrichmentMap all independently recovered mitochondrial oxidative phosphorylation as the dominant post-treatment signal.
+  * Mechanistically explained by the integrin–FAK–YAP–HIF-1α axis: stiff ECM suppresses OXPHOS via HIF-1α stabilization, so ECM softening relieves that suppression (Zhang, M., & Zhang, B. 2025).
+* Cross-method convergence — three independent frameworks pointing to the same answer — strong evidence rather than noise.
+ 
+**3. Where did predictions fail or diverge?**
+* The immune activation signal was weaker than expected
+   * Inflammatory response terms appeared in the combined ORA analysis but were not among the top results. 
+* GSEA did not recover immune gene sets at FDR < 0.05.
+   * Suggests that immune infiltration may not yet be a dominant transcriptional feature at the run-in timepoint sampled.
+
+
+---
+
+## References
+
+Zhang, M., & Zhang, B. (2025). Extracellular matrix stiffness: mechanisms in tumor progression and therapeutic potential in cancer. Experimental hematology & oncology, 14(1), 54. https://doi.org/10.1186/s40164-025-00647-2
+
 ---
  
 ## Useful Links
