@@ -33,7 +33,7 @@ I used a **two-row horizontal layout** with swimlanes:
 Each box contains four things: the step name, the tool and version, the key function or parameter, and the output. For example: *Filter & Normalize / edgeR v4 / filterByExpr + TMM / 16,413 genes*. 
 
 
-<img width="1440" height="700" alt="image" src="https://github.com/user-attachments/assets/adaefdbd-f419-450f-ae4a-2e941edad025" />
+<img width="1440" height="500" alt="image" src="https://github.com/user-attachments/assets/adaefdbd-f419-450f-ae4a-2e941edad025" />
 
  
 ---
